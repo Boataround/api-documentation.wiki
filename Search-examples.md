@@ -1,5 +1,7 @@
 Following examples show search posibilities with different parameters. Reference for */search* endpoints [https://api.boataround.com/#operation--search--get](here)
 
+If the request contains checkIn & checkOut parameters, response returns all available boats during the period. If checkIn & checkOut are not defined, response returns all boats with lowest expectable prices.
+
 ### Find boats in city ###
 
 Find boats in Split between 15th March 2019 and 22th March 2019
