@@ -1,4 +1,6 @@
-Following examples show search posibilities with different parameters. Reference for */search* endpoints [https://api.boataround.com/#operation--search--get](here)
+Following examples show search posibilities with different parameters. 
+
+Reference for [/search endpoints](https://api.boataround.com/#operation--search--get)
 
 If the request contains checkIn & checkOut parameters, response returns all available boats during the period. If checkIn & checkOut are not defined, response returns all boats with lowest expectable prices.
 
