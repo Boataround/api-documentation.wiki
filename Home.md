@@ -1,4 +1,4 @@
-Welcome to the api-documentation wiki!
+Welcome to the Boataround documentation wiki!
 
 - Good to know:
   - [Boat title and slug](https://github.com/Boataround/api-documentation/wiki/Boat-title-and-slug)
