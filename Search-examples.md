@@ -4,6 +4,8 @@ If the request contains checkIn & checkOut parameters, response returns all avai
 
 ### Find boats in city ###
 
+/GET request
+
 Find boats in Split between 15th March 2019 and 22th March 2019
 
 `https://api.boataround.com/v1/search?city=Split&checkIn=2019-03-15&checkOut=2019-03-22`
@@ -15,6 +17,8 @@ alternative:
 ***
 
 ### Find boats in marina ###
+
+/GET request
 
 Find boats in ACI Marina Split between 15th March 2019 and 22th March 2019.
 
@@ -28,6 +32,8 @@ alternative:
 
 ### Find specific category of boats ###
 
+/GET request
+
 Find sailing yachts in Split between 15th March 2019 and 22th March 2019
 
 `https://api.boataround.com/v1/search?city=Split&category=Sailing+Yacht&checkIn=2019-03-15&checkOut=2019-03-22`
@@ -35,6 +41,8 @@ Find sailing yachts in Split between 15th March 2019 and 22th March 2019
 ***
 
 ### Find boats with cabins ###
+
+/GET request
 
 - Find 3-cabin boats in Split between 15th March 2019 and 22th March 2019
 
@@ -47,6 +55,8 @@ Find sailing yachts in Split between 15th March 2019 and 22th March 2019
 ***
 
 ### Find boats from specific charter ###
+
+/GET request
 
 Find all boats in Croatia from charter Sunsail
 
