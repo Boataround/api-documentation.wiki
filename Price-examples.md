@@ -1,4 +1,6 @@
-Following examples show price posibilities with different parameters. Reference for /price endpoint https://api.boataround.com#operation--price--slug--get
+Following examples show price posibilities with different parameters. 
+
+Reference for [/price endpoint](https://api.boataround.com#operation--price--slug--get)
 
 ***Note***: This example uses existing boat. Availability for boat can change in time, different boat can be used or try to change checkIn & checkOut parameters
 
